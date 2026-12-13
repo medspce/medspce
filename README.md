@@ -2,6 +2,10 @@
   <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled465_20261213155106.png" alt="love" width="450">
 </p>
 
+<p align="center">
+  <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled466_20261213155604.png" alt="love" height="120" width="350">
+</p>
+
 <h1 align="center">me 𖹭</h1>
 
 
