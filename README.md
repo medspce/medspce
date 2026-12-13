@@ -6,11 +6,11 @@
 
 
 <p align="center">
-(♡ˊ͈ ꒳ ˋ͈) reverie  ᵒᵘ  clementine   ` 
+(♡ˊ͈ ꒳ ˋ͈) reverie  ᵒᵘ  subspace   ` 
 </p>
 
 <p align="center">
-  he she  pref , i am a minor; 
+  he him she he  pref , i am a minor; 
   subspace fictkin.
 </p>
 
