@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled466_20261213155604.png" alt="love" height="120" width="350">
+  <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled466_20261213155604.png" alt="love" height="80" width="250">
 </p>
 
 <h1 align="center">me 𖹭</h1>
