@@ -12,5 +12,15 @@
 <p align="center">
 (♡ˊ͈ ꒳ ˋ͈) reverie  ᵒᵘ  subspace   ` he him she he  pref , i am a minor; 
   subspace fictkin. i can be really sensitive and iwec , tho i will 
-  warm up really easily if u get2know me
+  warm up really easily if u get2know me , strawpage soon !
+</p>
+
+<p align="center">
+     。。。err❤︎r 。。。c❤︎de 。。。2cute 。。。
+</p>
+
+<p align="center">
+  <a href="https://rentry.co/subbyspce">
+    <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled484_20261214153303.png" alt="r𖹭ntry" width="150">
+  </a>
 </p>
