@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled465_20261213155106.png" alt="love" width="450">
+  <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled483_20261214150004_edit_6349307794294.png" alt="subby" width="450">
 </p>
 
 <p align="center">
-  <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled466_20261213155604.png" alt="love" height="80" width="250">
+  <img src="https://file.garden/anlwe6bchSkVMtJp/Untitled466_20261214151655.png" alt="spce" height="80" width="250">
 </p>
 
 <h1 align="center">⟢</h1>
